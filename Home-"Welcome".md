@@ -1,13 +1,11 @@
 # ¡Bienvenidos a mi Proyecto!
 Hoy quiero compartirles mi proyecto de software llamado "Plataforma de Bolsa de Trabajo", una herramienta creada para conectar empresas y personas que buscan empleo de una manera rápida, sencilla y moderna.
 
----
 
 ### 🌟 ¿De qué se trata?
 
 Es un sistema web donde las **empresas** pueden publicar sus ofertas laborales y los **candidatos** pueden registrarse, crear su perfil profesional y postularse fácilmente a las vacantes disponibles.
 
----
 
 ### 💻 ¿Qué puede hacer la plataforma?
 
